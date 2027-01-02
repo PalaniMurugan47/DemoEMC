@@ -1,1 +1,1 @@
-Dummy bava
+Hello VS Code, this is Git & GitHub.
